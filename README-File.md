@@ -5,7 +5,7 @@ This repository contains the source code for experimentation and the public data
 
 The paper for the same is:
 
-## **Das, S., Mandal, P., & Chatterji, S. (2021). Probabilistic Impact Score Generation using Ktrain-BERT to Identify Hate Words from Twitter Discussions. arXiv preprint arXiv:2111.12939.**
+## [**Das, S., Mandal, P., & Chatterji, S. (2021). Probabilistic Impact Score Generation using Ktrain-BERT to Identify Hate Words from Twitter Discussions. arXiv preprint arXiv:2111.12939.**](https://arxiv.org/ftp/arxiv/papers/2111/2111.12939.pdf)
 
 Or,
 
@@ -45,11 +45,19 @@ An example from both hateful and non-hateful tweets are:
 
 ### Non-Hateful Tweet:
 
-![POS3](https://user-images.githubusercontent.com/63003115/202840493-d531aac1-0601-4165-be34-52cd5086b0b3.png)
+<div align="center">
+
+ ![POS3](https://user-images.githubusercontent.com/63003115/202840493-d531aac1-0601-4165-be34-52cd5086b0b3.png)
+</div>
+
 
 ### Hateful Tweet:
 
-![NEG2](https://user-images.githubusercontent.com/63003115/202840524-a6c314c0-4e81-47ee-ab02-6bdd08bb478d.png)
+<div align="center">
+
+ ![NEG2](https://user-images.githubusercontent.com/63003115/202840524-a6c314c0-4e81-47ee-ab02-6bdd08bb478d.png)
+
+</div>
 
 
 ***
